@@ -18,7 +18,7 @@
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" />
 </picture>
 
-## 关于我
+## 👤 关于我
 
 | | |
 | :--- | :--- |
@@ -35,7 +35,7 @@
 
 ---
 
-## 学习路线
+## 🗺️ 学习路线
 
 ```text
 网络基础 → 协议分析 → 操作系统原理 → Windows 安全机制 → AD 安全 → 内网安全 → 监控检测 → 企业架构
@@ -43,18 +43,18 @@
 
 | 阶段 | 核心内容 | 状态 |
 | :--- | :--- | :---: |
-| 网络基础 | TCP/IP · ARP · VLAN · Routing | 已完成 |
-| 协议分析 | Wireshark · Packet Analysis | 已完成 |
-| 操作系统原理 | Windows / Linux Internals | 进行中 |
-| Windows 安全机制 | Token · ACL · LSASS · UAC | 进行中 |
-| Active Directory 安全 | Kerberos · NTLM · GPO | 计划中 |
-| 企业内网安全 | Attack Surface Analysis · Detection | 计划中 |
-| 安全监控与检测 | SIEM · Sysmon · Monitoring | 计划中 |
-| 企业安全架构 | Zero Trust · Privileged Access | 计划中 |
+| 网络基础 | TCP/IP · ARP · VLAN · Routing | ✅ 已完成 |
+| 协议分析 | Wireshark · Packet Analysis | ✅ 已完成 |
+| 操作系统原理 | Windows / Linux Internals | 🔄 进行中 |
+| Windows 安全机制 | Token · ACL · LSASS · UAC | 🔄 进行中 |
+| Active Directory 安全 | Kerberos · NTLM · GPO | ⏳ 计划中 |
+| 企业内网安全 | Attack Surface Analysis · Detection | ⏳ 计划中 |
+| 安全监控与检测 | SIEM · Sysmon · Monitoring | ⏳ 计划中 |
+| 企业安全架构 | Zero Trust · Privileged Access | ⏳ 计划中 |
 
 ---
 
-## 技能栈
+## 🛠️ 技能栈
 
 | 分类 | 技术栈 |
 | :--- | :--- |
@@ -82,17 +82,17 @@
 
 ---
 
-## 核心项目
+## 🚀 核心项目
 
 | 项目 | 描述 | 状态 |
 | :--- | :--- | :---: |
-| **[Network-Engineering-Notes](https://github.com/Cyph3rLab/Network-Engineering-Notes)** | 一站式知识库：网络协议分析、内网渗透实战手册、Python 脚本合集 | 持续更新 |
-| **[vps-harden](https://github.com/Cyph3rLab/vps-harden)** | VPS 一键加固，含防锁死回滚、配置漂移检测、SSH 事件研判 | v1.6 |
-| **[wrt-block](https://github.com/Cyph3rLab/wrt-block)** | OpenWrt / iStoreOS 按 MAC 拉黑设备，可穿透透明代理 | 可用 |
+| **[Network-Engineering-Notes](https://github.com/Cyph3rLab/Network-Engineering-Notes)** | 一站式知识库：网络协议分析、内网渗透实战手册、Python 脚本合集 | 🔄 持续更新 |
+| **[vps-harden](https://github.com/Cyph3rLab/vps-harden)** | VPS 一键加固，含防锁死回滚、配置漂移检测、SSH 事件研判 | ✅ v1.6 |
+| **[wrt-block](https://github.com/Cyph3rLab/wrt-block)** | OpenWrt / iStoreOS 按 MAC 拉黑设备，可穿透透明代理 | ✅ 可用 |
 
 ---
 
-## 近期实验
+## 📚 近期实验
 
 - ARP 协议分析与 ARP 欺骗脚本（Scapy，实验环境）
 - TCP SYN 半开端口扫描器（多线程，自研）
@@ -104,7 +104,7 @@
 
 ---
 
-## 实验环境
+## 🧪 实验环境
 
 **当前环境**：Windows Server / Linux 靶机 + Kali 攻击机，用于协议攻击与提权练习。
 **下一步**：搭建 Windows 域环境，深入内网横向移动与域渗透。
@@ -131,7 +131,7 @@ homelab/
 
 ---
 
-## GitHub 统计
+## 📊 GitHub 统计
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Cyph3rLab&theme=tokyonight&hide_border=true" height="160" alt="GitHub streak" />
@@ -139,7 +139,7 @@ homelab/
 
 ---
 
-## Security Philosophy
+## 🧭 Security Philosophy
 
 > *"Security is not only about finding vulnerabilities,*
 > *but understanding how systems communicate, authenticate and defend."*
@@ -148,7 +148,7 @@ homelab/
 
 ---
 
-## 联系方式
+## 📫 联系方式
 
-Email：[cyph3r1ab@outlook.com](mailto:cyph3r1ab@outlook.com)
-GitHub：[Cyph3rLab](https://github.com/Cyph3rLab)
+📧 Email：[cyph3r1ab@outlook.com](mailto:cyph3r1ab@outlook.com)
+🔗 GitHub：[Cyph3rLab](https://github.com/Cyph3rLab)
